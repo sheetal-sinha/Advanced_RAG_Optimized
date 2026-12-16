@@ -1,6 +1,6 @@
 # CacheRAG — Hybrid Search RAG with In-Memory Semantic Cache
 
-A learning-focused RAG application using:
+A learning-focused RAG application using the:
 - Qdrant for dense vector retrieval
 - Elasticsearch BM25 for lexical retrieval
 - Reciprocal Rank Fusion (RRF)
